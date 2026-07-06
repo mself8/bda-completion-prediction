@@ -1,0 +1,18 @@
+# 원본 설문 데이터 — 개인 응답 포함, 저장소에 포함하지 않음
+data/*.csv
+
+# 모델 출력물 (실행 시 재생성)
+submission.csv
+submission_*.csv
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# OS / 에디터
+.DS_Store
+.vscode/
